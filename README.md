@@ -25,24 +25,18 @@ An Android app for staycation and transient-house owners to manage bookings, pay
 - 100+ Firestore security-rule tests
 
 ### [Staycation Studio](https://github.com/Johnn316/staycation-studio): websites for Philippine staycation owners
-A studio site with three complete sample websites (condo, resort, staycation house). [Live site](https://staycation-studio.albinojohnmark23.workers.dev)
+My own web design business. The studio site showcases three complete sample websites, each with its own design, pages and interactions: **NOIR Residence** (a city condo), **Tide House** (a resort with private-pool villas and scroll-driven motion) and **Weekend Home** (a staycation house with a guest counter and an interactive room explorer). [Live site](https://staycation-studio.albinojohnmark23.workers.dev)
 
 `Astro` `TypeScript` `Tailwind CSS` `Cloudflare`
 
+- 19 static, mobile-first pages, deployed automatically from GitHub to Cloudflare
 - Content-Security-Policy generated at build time, plus security headers on every page
+- Animations respect the reduced-motion setting; every page tested with Playwright
 
-### [Blessed Haven](https://github.com/Johnn316/Blessed-haven-Landing): staycation landing page (client work)
-Landing page for a staycation in Clark, Pampanga: photo galleries per unit and scroll animations.
-
-`Flutter Web`
-
-### [BiyaheBuddy PH](https://github.com/Johnn316/biyahebuddy-ph): offline AI driving companion
-Team entry for the AppBuildersPH Hackathon 2026. Traffic rules, fines and emergency help without a signal. I built the frontend.
-
-`Flutter` `Android`
-
-## Learning projects
-[Offix](https://github.com/Johnn316/Offix) (PHP MVC CRM) · [Meadowbrook ERP](https://github.com/Johnn316/Meadowbrook-ERP) · [World Explorers](https://github.com/Johnn316/World-Explorers): built while learning new stacks, not actively maintained.
+## Other projects
+- [Offix](https://github.com/Johnn316/Offix): client CRM on a hand-rolled PHP MVC framework (router, autoloader, CSRF, module system). Phase 1 delivered.
+- [BiyaheBuddy PH](https://github.com/Johnn316/biyahebuddy-ph): hackathon prototype from AppBuildersPH 2026, an offline AI driving companion for Filipino drivers (I built the frontend)
+- Learning projects, not maintained: [Meadowbrook ERP](https://github.com/Johnn316/Meadowbrook-ERP) · [World Explorers](https://github.com/Johnn316/World-Explorers)
 
 ## Tools
 Flutter / Dart · Firebase (Firestore, Auth, Cloud Functions) · TypeScript · Astro · PHP / MySQL · Git
