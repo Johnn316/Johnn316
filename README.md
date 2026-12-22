@@ -24,14 +24,14 @@ An Android app for staycation and transient-house owners to manage bookings, pay
 - Billing kill switch that cuts cloud spending at a budget cap
 - 100+ Firestore security-rule tests
 
-### [Staycation Studio](https://github.com/Johnn316/staycation-studio): websites for Philippine staycation owners
-My own web design business. The studio site showcases three complete sample websites, each with its own design, pages and interactions: **NOIR Residence** (a city condo), **Tide House** (a resort with private-pool villas and scroll-driven motion) and **Weekend Home** (a staycation house with a guest counter and an interactive room explorer). [Live site](https://staycation-studio.albinojohnmark23.workers.dev)
+### [Staycation Studio](https://github.com/Johnn316/staycation-studio): web design studio for Philippine staycation owners
+My own web design business, built as a client-facing showroom. Instead of describing what I could build, the site shows it: three complete sample websites, one for each type of property: **NOIR Residence** (a city condo), **Tide House** (a resort with private-pool villas) and **Weekend Home** (a staycation house for big groups). An owner browses them, picks the style closest to their property, and I tailor it to their brand, photos, rooms and rates. [Live site](https://staycation-studio.albinojohnmark23.workers.dev)
 
 `Astro` `TypeScript` `Tailwind CSS` `Cloudflare`
 
-- 19 static, mobile-first pages, deployed automatically from GitHub to Cloudflare
+- Each sample is a full multi-page site with its own design and interactions, such as scroll-driven motion and an interactive room explorer
+- Static, mobile-first and fast; deploys automatically from GitHub to Cloudflare
 - Content-Security-Policy generated at build time, plus security headers on every page
-- Animations respect the reduced-motion setting; every page tested with Playwright
 
 ## Other projects
 - [Offix](https://github.com/Johnn316/Offix): client CRM on a hand-rolled PHP MVC framework (router, autoloader, CSRF, module system). Phase 1 delivered.
